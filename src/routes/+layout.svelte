@@ -24,7 +24,7 @@
 			<a href="/" class={page.url.pathname === "/" ? "text-black" : ""}
 				>Home</a
 			>
-			<a href="/wiki">Wiki</a>
+			<a href="http://mrtz1503.github.io/md-wiki">Wiki</a>
 		</div>
 
 		<div class="">
@@ -39,9 +39,10 @@
 </div>
 
 <footer class="flex flex-col text-sm">
-	<p class="self-center">Bye.</p>
+	<p class="self-center text-xl">🤔</p>
 	<div class="flex flex-row justify-between gap-8 py-8 text-gray-400 ">
 		<a href="/imprint">Imprint</a>
+		<p>Build with ❤️ and SvelteKit</p>
 		<p>© 2026</p>
 	</div>
 </footer>

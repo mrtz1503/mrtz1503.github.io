@@ -1,21 +1,15 @@
 <script lang="ts">
-	type Props = {
-		title: string;
-		description: string;
-		year: string;
-		category: string;
-		image: string;
-		url: string;
-	};
+	import type { Project } from "$lib/projects";
+	
 
-	let { title, description, year, category, image, url }: Props = $props();
+	let { title, description, image, url }: Project = $props();
 </script>
 
 <div class="flex flex-col gap-3">
-	<img src={image} alt={title} class="aspect-video bg-gray-200 opacity-60" />
+	<img src={image} alt={title} class="aspect-video bg-gray-200 opacity-100" />
 
 	<a
-		href={title}
+		href={url}
 		class="flex flex-row justify-between gap-6 duration-300 hover:scale-101 hover:text-blue-400"
 	>
 		<p class="underline">{title}</p>
