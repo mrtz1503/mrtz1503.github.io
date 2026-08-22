@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+@theme {
+    --font-inter: 'Inter';
+    --color-black: #1f1f1f;
+}
