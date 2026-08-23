@@ -8,7 +8,7 @@
 <div class="flex flex-col gap-3">
 	<img src={image} alt={title} class="aspect-video bg-gray-200 opacity-100" />
 
-	<a
+	<a data-goatcounter-click="{url}"
 		href={url}
 		class="flex flex-row justify-between gap-6 duration-300 hover:scale-101 hover:text-blue-400"
 	>

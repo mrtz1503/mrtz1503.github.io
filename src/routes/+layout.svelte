@@ -24,11 +24,11 @@
 			<a href="/" class={page.url.pathname === "/" ? "text-black" : ""}
 				>Home</a
 			>
-			<a href="http://mrtz1503.github.io/md-wiki">Wiki</a>
+			<a data-goatcounter-click="https://mrtz1503.github.io/md-wiki" href="https://mrtz1503.github.io/md-wiki">Wiki</a>
 		</div>
 
 		<div class="">
-			<a href="https://github.com/mrtz1503" class="underline">GitHub</a>
+			<a data-goatcounter-click="https://github.com/mrtz1503" href="https://github.com/mrtz1503" class="underline">GitHub</a>
 		</div>
 	</div>
 </nav>
