@@ -33,7 +33,7 @@
 	</div>
 </nav>
 
-<div class="flex-grow">
+<div class="grow">
 {@render children()}
 
 </div>
